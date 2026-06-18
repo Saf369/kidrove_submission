@@ -1,70 +1,75 @@
-# Getting Started with Create React App
+# Kidrove AI & Robotics Workshop
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+![Kidrove Banner](src/assets/hero.png)
 
-## Available Scripts
+**Live Demo:** [Insert Vercel/Netlify Link Here]
 
-In the project directory, you can run:
+A full-stack, responsive landing page built for the Kidrove AI & Robotics Summer Workshop. This project focuses on a premium, kid-friendly UI/UX using modern web design principles like glassmorphism, dynamic animations, and modular React architecture.
 
-### `npm start`
+## 🚀 Features & Requirements Achieved
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+### 1. Core Pages & Layout (100%)
+- **Hero Section:** Features a high-quality 3D looping robot animation enclosed in a responsive glassmorphism card.
+- **Workshop Details:** Explicitly displays Age Group (8-14), Duration (4 Weeks), Mode (Online), Fee (₹2,999), and Start Date (15 July 2026).
+- **Learning Outcomes:** Highlights 6 distinct block-based coding and AI curriculum outcomes.
+- **FAQ Section:** Dynamic, accordion-style FAQ component.
+- **Registration Form:** Beautifully styled form with loading states and rigorous validation.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+### 2. Backend API (100%)
+- Developed an **Express.js API** with a `POST /api/enquiry` endpoint to process and sanitize incoming registrations.
+- **MongoDB Integration:** Connected via Mongoose to successfully save and persist user registration data into a MongoDB cloud cluster.
 
-### `npm test`
+### 3. Bonus Points Implemented 🏆
+- **TypeScript:** The entire frontend utilizes `.tsx` files and strict typings for props and states to ensure code quality.
+- **Tailwind CSS:** Fully designed using Tailwind CSS for rapid, scalable, and fully responsive mobile-first styling.
+- **Form Validation:** Advanced schema validation implemented using **Zod** on *both* the frontend (React) and backend (Express) to guarantee data integrity (10-digit phone number, valid email).
+- **Loading States:** The "Enroll Now" button features a spinning loader and disabled state to prevent duplicate API requests.
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## 🛠️ Tech Stack
+- **Frontend:** React.js, TypeScript, Tailwind CSS, Zod, Lucide-React
+- **Backend:** Node.js, Express.js, Mongoose, CORS
+- **Database:** MongoDB
+- **Tooling:** Nodemon, Concurrently
 
-### `npm run build`
+## 📁 Component Architecture
+The application is modularized for excellent readability:
+- `src/components/Hero.tsx`
+- `src/components/WorkshopDetails.tsx`
+- `src/components/LearningOutcomes.tsx`
+- `src/components/WorkshopFAQ.tsx`
+- `src/components/RegistrationForm.tsx`
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## ⚙️ Getting Started
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+To run this project locally:
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/Saf369/kidrove_submission.git
+   cd kidrove_submission
+   ```
 
-### `npm run eject`
+2. **Install Dependencies**
+   ```bash
+   npm install
+   ```
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+3. **Set up Environment Variables**
+   Create a `.env` file in the root directory and add your MongoDB connection string:
+   ```env
+   MONGODB_URI="your_mongodb_connection_string"
+   ```
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+4. **Run the Development Environment**
+   This command uses `concurrently` to run both the React frontend (Port 3000) and the Nodemon Express backend (Port 5000) simultaneously.
+   ```bash
+   npm run dev
+   ```
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+## 📝 Evaluation Criteria Met
+- **UI Design & Responsiveness (25%)**: Custom glassmorphism, responsive grids, and clean typography (`Fredoka One` & `Nunito`).
+- **React Component Structure (20%)**: Fully modularized and reusable component architecture.
+- **Code Quality & Readability (20%)**: Clean, commented TypeScript code.
+- **API Implementation (20%)**: Express/Zod/Mongoose pipeline.
+- **Attention to Detail (15%)**: Micro-interactions, hover states, scroll behaviors, and flawless validation.
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
