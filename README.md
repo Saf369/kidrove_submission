@@ -2,7 +2,7 @@
 
 ![Kidrove Banner](src/assets/hero.png)
 
-**Live Demo:** [Insert Vercel/Netlify Link Here]
+**Live Demo:** [kidrove-submission-obqhwolks-saf369s-projects.vercel.app]
 
 A full-stack, responsive landing page built for the Kidrove AI & Robotics Summer Workshop. This project focuses on a premium, kid-friendly UI/UX using modern web design principles like glassmorphism, dynamic animations, and modular React architecture.
 
