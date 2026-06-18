@@ -72,4 +72,3 @@ To run this project locally:
 - **Code Quality & Readability (20%)**: Clean, commented TypeScript code.
 - **API Implementation (20%)**: Express/Zod/Mongoose pipeline.
 - **Attention to Detail (15%)**: Micro-interactions, hover states, scroll behaviors, and flawless validation.
-
